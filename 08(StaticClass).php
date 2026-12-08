@@ -4,7 +4,7 @@
 // Static property + method can use outside class without object
 
 class Static01{
-    public static $name = "Yahu Babas";
+    public static $name = "Babas";
     
         public static function show(){
             echo self::$name;
